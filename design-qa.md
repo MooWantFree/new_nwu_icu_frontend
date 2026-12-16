@@ -62,7 +62,7 @@ No actionable P0, P1, or P2 visual differences remain for the requested color an
 
 ## Addendum — Guestbook collapsed reply
 
-- Source visual truth path: `C:\Users\ms\AppData\Local\Temp\codex-clipboard-65cdd963-d8d9-42f2-ae7e-e1dd5ff0125b.png` (1713 × 1260 px).
+- The reference screenshot measures 1713 × 1260 px.
 - Implementation: `http://localhost:5173/guestbook/3`, 959 × 911 CSS px at device pixel ratio 2.
 - Implementation screenshot: focused 860 × 90 inline Codex in-app Browser capture; the browser surface did not expose a filesystem path.
 - State: direct child reply collapsed while its parent remains expanded.
@@ -74,7 +74,7 @@ No actionable P0, P1, or P2 visual differences remain for the requested color an
 
 ## Addendum — Course review submission flow
 
-- Source visual truth path: `C:\Users\ms\.codex\generated_images\01a078b9-a98b-7790-b885-3a578ad111d3\exec-a04f2647-986e-4a1d-92c1-b6dad2d498be.png` (1672 × 942 px).
+- The reference screenshot measures 1672 × 942 px.
 - Implementation: `http://localhost:5173/review/course/3447`, **编辑评价 → 补充信息** state, rendered in the Codex in-app browser at 674 × 909 px and 1× density; the inline browser capture has no filesystem path.
 - State and interaction evidence: writing first hides all score and privacy inputs; continuing shows a content preview, return-to-edit control, five-level overall and four metric scales, semester, and anonymity. Existing values—including `2017-秋`—were retained after correcting the semester label match to `parseInt`.
 - Responsive evidence: the browser capture confirmed a narrow, scroll-safe modal with persistent actions. At the `sm` breakpoint the score rows and the semester/anonymity grid are deliberately defined to stack into one column, preventing horizontal overflow for phone widths.
